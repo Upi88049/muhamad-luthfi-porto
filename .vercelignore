@@ -1,0 +1,32 @@
+# System & unused template files
+.DS_Store
+**/.DS_Store
+light/
+php/
+css/scss/
+js/vendor/
+js/scripts.js
+blog-single.html
+main.html
+css/vendor/icomoon/demo.html
+css/vendor/icomoon/demo-files/
+css/vendor/icomoon/selection.json
+css/vendor/icomoon/Read Me.txt
+css/vendor/bootstrap.css
+css/vendor/bootstrap.css.map
+css/vendor/bootstrap.min.css.map
+
+# Unused reference & original backup images
+images/referensi_gallery.mp4
+images/*real*
+images/post_*.jpg
+images/about_me_pic.jpg
+images/cover_bg_1.jpg
+images/logo-*.png
+images/person_*.jpg
+images/work_1_full.jpg
+images/work_1_a_full.jpg
+images/work_2_*.jpg
+images/work_3_a_full.jpg
+images/work_8_md.jpg
+images/work_9_a_md.jpg
